@@ -1,174 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Payra — Privacy Policy / Gizlilik Politikası</title>
-<style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 32px 24px 64px;
-    line-height: 1.6;
-    color: #1a1a1a;
-    background: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    body { color: #ececec; background: #111; }
-    a { color: #6ea8ff; }
-    hr { border-color: #333; }
-  }
-  h1 { font-size: 1.9em; margin-bottom: 4px; }
-  h2 { margin-top: 1.6em; font-size: 1.25em; }
-  h3 { margin-top: 1.3em; font-size: 1.05em; }
-  .lang-toggle {
-    display: flex; gap: 8px; margin: 16px 0 24px;
-  }
-  .lang-toggle a {
-    padding: 6px 14px; border-radius: 999px;
-    background: #eee; color: #1a1a1a; text-decoration: none; font-size: 0.9em;
-  }
-  @media (prefers-color-scheme: dark) {
-    .lang-toggle a { background: #2a2a2a; color: #ececec; }
-  }
-  .lang-toggle a.active { background: #4f46e5; color: white; }
-  .meta { color: #888; font-size: 0.9em; }
-  ul { padding-left: 1.2em; }
-  hr { margin: 48px 0; border: none; border-top: 1px solid #ddd; }
-  .lang { display: none; }
-  .lang:target { display: block; }
-  #en:target ~ #tr,
-  #tr:target ~ #en { display: none; }
-  /* Default: show English */
-  body:not(:has(.lang:target)) #en { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atalab</title>
+<link rel="canonical" href="https://atalab.dev/payra/privacy/">
+<script>
+// Eski adres: aynı sayfanın atalab.dev'deki yerine gider. Uygulamanın söylediği dil ve # sonrası (paylaşılan program) korunur.
+(function () {
+  var h = location.hash, l = new URLSearchParams(location.search).get("lang") || (/^#(tr|en)$/.test(h) ? h.slice(1) : "");
+  if (/^#(tr|en)$/.test(h)) h = "";
+  var s = l === "tr" || l === "en", d = s ? l : /^tr\b/i.test(navigator.language || "") ? "tr" : "en";
+  location.replace("https://atalab.dev/" + (d === "tr" ? "tr/" : "") + "payra/privacy/" + (s ? "?lang=" + l : "") + h);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://atalab.dev/tr/payra/privacy/"></noscript>
+<style>body{font:17px/1.6 -apple-system,system-ui,sans-serif;max-width:560px;margin:0 auto;padding:48px 22px;background:#F0F4EC;color:#0F3D2E}a{color:inherit}</style>
 </head>
 <body>
-
-<div class="lang-toggle">
-  <a href="#en">English</a>
-  <a href="#tr">Türkçe</a>
-</div>
-
-<section id="en" class="lang">
-  <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 28 December 2026 · Effective: 28 December 2026</p>
-
-  <p>This Privacy Policy explains how the Payra mobile application ("Payra", "we", "us") handles data when you use the app. Payra is developed by Atain Studio.</p>
-
-  <h2>1. Data Stored On Your Device</h2>
-  <p>Payra is designed as a local-first app. Your groups, people, expenses, and the calculations you create are stored <strong>only on your device</strong> using Apple's SwiftData framework. We do not upload, sync, or transmit this content to any server we operate. If you use iCloud or computer backups, app data may be included in your device backup, which is controlled by your Apple account.</p>
-
-  <h2>2. Data Collected By Third-Party Services</h2>
-  <p>Payra integrates the following third-party services. Each service has its own privacy policy and processes data independently:</p>
-
-  <h3>Google AdMob (advertising)</h3>
-  <p>If you are using the free version of Payra, we display banner advertisements served by Google AdMob. AdMob may collect:</p>
-  <ul>
-    <li>Advertising identifier (IDFA, with your consent via Apple's App Tracking Transparency prompt)</li>
-    <li>Device information (model, OS version, locale, language)</li>
-    <li>Coarse location derived from IP address</li>
-    <li>Ad interaction data (impressions, clicks)</li>
-  </ul>
-  <p>In the European Economic Area, the United Kingdom, and Switzerland, we display a consent screen powered by Google's User Messaging Platform (UMP) on first launch where you can accept or reject personalised ads.</p>
-  <p>Google AdMob privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-
-  <h3>RevenueCat (in-app purchases)</h3>
-  <p>RevenueCat checks with Apple's App Store whether Payra Pro (a one-time purchase) is active. It runs each time the app opens, even if you have not bought Pro. RevenueCat receives an anonymised user identifier, App Store receipt data, and basic device information to deliver entitlement state. We do not receive your Apple ID, email, or payment information.</p>
-  <p>RevenueCat privacy policy: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
-
-  <h3>Apple App Store</h3>
-  <p>Purchases are processed by Apple. Apple's privacy policy applies: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>3. Data We Do Not Collect</h2>
-  <p>We, Atain Studio, do not collect your name, email, phone number, contacts, photos, location, microphone, camera, or any other personal information. The names you type into the app (group names, person names, expense notes) remain on your device.</p>
-
-  <h2>4. Your Rights (GDPR / UK GDPR / KVKK)</h2>
-  <p>If you are in the European Economic Area, the United Kingdom, Türkiye (Article 11 of the KVKK), or another jurisdiction with similar laws, you have the right to:</p>
-  <ul>
-    <li>Access the personal data we hold about you</li>
-    <li>Request correction or deletion of that data</li>
-    <li>Withdraw consent for personalised advertising at any time (from version 1.0.2, in the "Info &amp; Pro" tab under "Privacy"; in earlier versions, by reinstalling the app, which also deletes your local data). You can change tracking permission at any time in iPhone Settings</li>
-    <li>Lodge a complaint with your local supervisory authority (in Türkiye, the Personal Data Protection Authority)</li>
-  </ul>
-  <p>Because Payra does not store your personal data on our servers, most rights are exercised directly through the third-party services above or by deleting the app, which removes all local data.</p>
-
-  <h2>5. Children</h2>
-  <p>Payra is rated 4+ but is not directed at children under 13. We do not knowingly collect personal information from children under 13.</p>
-
-  <h2>6. Data Retention</h2>
-  <p>Local data is retained until you delete it inside the app or uninstall Payra. Third-party services retain data according to their own policies and may process it on servers outside your country.</p>
-
-  <h2>7. Changes To This Policy</h2>
-  <p>We may update this policy from time to time. The "Last updated" date at the top reflects the latest revision. The current version is always published on this page.</p>
-
-  <h2>8. Contact</h2>
-  <p>For privacy-related questions, contact us at: <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-
-  <hr />
-  <p class="meta">Developer: Atain Studio · App: Payra (com.atainstudio.Payra)</p>
-</section>
-
-<section id="tr" class="lang">
-  <h1>Gizlilik Politikası</h1>
-  <p class="meta">Son güncelleme: 28 Aralık 2026 · Yürürlük: 28 Aralık 2026</p>
-
-  <p>Bu Gizlilik Politikası, Payra mobil uygulamasını ("Payra", "biz") kullandığınızda verilerin nasıl işlendiğini açıklar. Payra, Atain Studio tarafından geliştirilmiştir.</p>
-
-  <h2>1. Cihazınızda Saklanan Veriler</h2>
-  <p>Payra yerel-öncelikli (local-first) bir uygulama olarak tasarlanmıştır. Oluşturduğunuz gruplar, kişiler, harcamalar ve hesaplamalar <strong>yalnızca cihazınızda</strong>, Apple'ın SwiftData çerçevesi kullanılarak saklanır. Bu içerikler hiçbir sunucumuza yüklenmez, senkronize edilmez veya iletilmez. iCloud ya da bilgisayar yedeği kullanıyorsanız uygulama verileri cihaz yedeğinize girebilir; bu yedeği Apple hesabınız yönetir.</p>
-
-  <h2>2. Üçüncü Taraf Hizmetlerin Topladığı Veriler</h2>
-  <p>Payra aşağıdaki üçüncü taraf hizmetleri entegre eder. Her hizmetin kendi gizlilik politikası vardır ve veriler bağımsız olarak işlenir:</p>
-
-  <h3>Google AdMob (reklam)</h3>
-  <p>Payra'nın ücretsiz sürümünü kullanıyorsanız, Google AdMob aracılığıyla banner reklamları gösteririz. AdMob şunları toplayabilir:</p>
-  <ul>
-    <li>Reklam tanımlayıcısı (IDFA — Apple'ın App Tracking Transparency penceresi üzerinden izninizle)</li>
-    <li>Cihaz bilgileri (model, işletim sistemi sürümü, dil, bölge)</li>
-    <li>IP adresinden türetilen yaklaşık konum</li>
-    <li>Reklam etkileşimi verileri (görüntüleme, tıklama)</li>
-  </ul>
-  <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılar için Google'ın User Messaging Platform (UMP) hizmetiyle ilk açılışta bir izin ekranı gösterilir; kişiselleştirilmiş reklamları kabul edebilir veya reddedebilirsiniz.</p>
-  <p>Google AdMob gizlilik politikası: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
-
-  <h3>RevenueCat (uygulama içi satın alma)</h3>
-  <p>RevenueCat, Payra Pro'nun (tek seferlik satın alma) etkin olup olmadığını Apple App Store ile doğrular. Pro almamış olsanız da uygulama her açıldığında çalışır. RevenueCat anonimleştirilmiş bir kullanıcı kimliği, App Store makbuz verileri ve temel cihaz bilgilerini alır. Apple ID'niz, e-postanız veya ödeme bilgileriniz tarafımıza iletilmez.</p>
-  <p>RevenueCat gizlilik politikası: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
-
-  <h3>Apple App Store</h3>
-  <p>Satın almalar Apple tarafından işlenir. Apple'ın gizlilik politikası geçerlidir: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></p>
-
-  <h2>3. Toplamadığımız Veriler</h2>
-  <p>Atain Studio olarak adınızı, e-postanızı, telefon numaranızı, kişilerinizi, fotoğraflarınızı, konumunuzu, mikrofonunuzu, kameranızı veya başka herhangi bir kişisel bilginizi toplamaz. Uygulamaya yazdığınız isimler (grup, kişi, harcama notları) cihazınızda kalır.</p>
-
-  <h2>4. Haklarınız (KVKK / GDPR)</h2>
-  <p>Türkiye'de (KVKK'nın 11. maddesi), Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta veya benzer yasalara tabi başka bir ülkede yaşıyorsanız, aşağıdaki haklara sahipsiniz:</p>
-  <ul>
-    <li>Hakkınızda tutulan kişisel verilere erişme</li>
-    <li>Bu verilerin düzeltilmesini veya silinmesini talep etme</li>
-    <li>Kişiselleştirilmiş reklam onayınızı dilediğiniz zaman geri çekme (1.0.2 sürümünden itibaren "Bilgi &amp; Pro" sekmesindeki "Gizlilik" bölümünden; önceki sürümlerde yerel verileri de silen yeniden yüklemeyle). İzleme iznini iPhone Ayarlar'dan istediğiniz zaman değiştirebilirsiniz</li>
-    <li>Yerel denetim makamına (Türkiye'de Kişisel Verileri Koruma Kurumu) şikâyette bulunma</li>
-  </ul>
-  <p>Payra kişisel verilerinizi kendi sunucularımızda saklamadığı için bu hakların çoğu doğrudan yukarıdaki üçüncü taraf hizmetler üzerinden veya uygulamayı silerek (tüm yerel verileri kaldırır) kullanılabilir.</p>
-
-  <h2>5. Çocuklar</h2>
-  <p>Payra 4+ derecelidir ancak 13 yaş altı çocuklara yönelik değildir. 13 yaş altı çocuklardan bilerek kişisel bilgi toplamayız.</p>
-
-  <h2>6. Veri Saklama Süresi</h2>
-  <p>Yerel veriler, uygulama içinden silene veya Payra'yı kaldırana kadar saklanır. Üçüncü taraf hizmetler verileri kendi politikalarına göre saklar ve yurt dışındaki sunucularda işleyebilir.</p>
-
-  <h2>7. Bu Politikadaki Değişiklikler</h2>
-  <p>Bu politikayı zaman zaman güncelleyebiliriz. En üstteki "Son güncelleme" tarihi en son revizyonu yansıtır. Güncel sürüm her zaman bu sayfada yayımlanır.</p>
-
-  <h2>8. İletişim</h2>
-  <p>Gizlilikle ilgili sorularınız için bize ulaşın: <a href="mailto:ataaunall@gmail.com">ataaunall@gmail.com</a></p>
-
-  <hr />
-  <p class="meta">Geliştirici: Atain Studio · Uygulama: Payra (com.atainstudio.Payra)</p>
-</section>
-
+<p>Bu sayfa taşındı: <a href="https://atalab.dev/tr/payra/privacy/">atalab.dev/tr/payra/privacy/</a></p>
+<p lang="en">This page has moved: <a href="https://atalab.dev/payra/privacy/">atalab.dev/payra/privacy/</a></p>
 </body>
 </html>
